@@ -6,7 +6,7 @@ const sceneCache=new Map();
 const keyText=new URLSearchParams(location.search).get('view');
 let key;
 function blobURL(data){return URL.createObjectURL(new Blob([data],{type:'image/jpeg'}));}
-const mediaRoot='';
+const mediaRoot='https://cdn.jsdelivr.net/gh/hongyangjian/panorama-viewer-3e599@7ab788259845296f67c95c8d85ae50d70edc8345/';
 async function fetchEncrypted(file) {
  const controllers=[new AbortController(),new AbortController()];
  let fallbackTimer;
