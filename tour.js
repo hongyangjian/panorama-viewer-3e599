@@ -4,7 +4,7 @@ const rail=get('rail'), grid=get('grid'), sheet=get('sheet'), busy=get('busy'), 
 let viewer, rooms=[], wanted, active, sequence=0, firstLoad=true, initializing=false;
 const sceneCache=new Map();
 function blobURL(data){return URL.createObjectURL(new Blob([data],{type:'image/jpeg'}));}
-const mediaRoot='';
+const mediaRoot='https://cdn.jsdelivr.net/gh/hongyangjian/panorama-viewer-3e599@2bb268bd170852f1c86665a577d307568421acad/';
 async function fetchPack(file) {
  const controllers=[new AbortController(),new AbortController()];
  let fallbackTimer;
